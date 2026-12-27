@@ -1,0 +1,27 @@
+{
+ "name": "Ek Din FAST Mein",
+ "short_name": "Ek Din",
+ "description": "One student day on a 3D copy of the campus. Fan made by a student, not an official university product.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#10181f",
+ "theme_color": "#0c4f8f",
+ "icons": [
+  {
+   "src": "./icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "./icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "./favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
