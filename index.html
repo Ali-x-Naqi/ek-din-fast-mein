@@ -24,8 +24,8 @@
 @media(max-height:480px){#load .bd{padding-top:18px;padding-bottom:18px;bottom:12px}#load h1{font-size:30px}#load .ln{display:none}#load .tr{margin-top:12px}#load .fan{margin-top:8px}}@media(prefers-reduced-motion:reduce){#load .tr b{animation:none;display:none}#load,#load .tr i{transition:none}}
 </style>
 <script>{const q=new URLSearchParams(location.search),c=navigator.connection||{},p=q.get('set')?q.get('set')==='phone':matchMedia('(pointer:coarse)').matches||c.saveData||/2g|3g/.test(c.effectiveType||'');globalThis.__ASSET=(p=>d=>'../'+p[d]+'/')(p?{"tex":"a/tex-64a6a3ff","gen":"a/gen-bc174089","sky":"a/sky-b2019101","models":"a/models-2223b8b2","game":"a/game-d31a9071","ui":"a/ui-4ba7d3d0"}:{"tex":"a/tex-ad851ed1","gen":"a/gen-92e71f97","sky":"a/sky-b2019101","models":"a/models-ee23dcab","game":"a/game-d31a9071","ui":"a/ui-4ba7d3d0"});if(!q.has('shot'))for(const[d,f]of [["sky","autumn_field_puresky_1k.hdr"],["gen","start.geo"]]){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.fetchPriority='low';l.href='./js/'+__ASSET(d)+f;document.head.append(l)}}</script>
-<link rel="modulepreload" href="./js/app-XJ4MSUNI.js">
-<link rel="modulepreload" href="./js/run-6QFDCUIG.js">
+<link rel="modulepreload" href="./js/app-KK32CTHW.js">
+<link rel="modulepreload" href="./js/run-GACAFSFF.js">
 <link rel="modulepreload" href="./js/plants-WZG2EQ3T.js">
 <link rel="modulepreload" href="./js/chunk-ZYOW5BUI.js">
 <link rel="modulepreload" href="./js/chunk-NYIWALJ2.js">
@@ -39,12 +39,12 @@
 </head>
 <body><canvas id="view"></canvas>
 <div id="load"><picture><source media="(max-aspect-ratio:4/5)" srcset="./img/load-phone-1fe1fb49.webp"><img src="./img/load-desktop-2bba04bd.webp" alt="" fetchpriority="high"></picture>
-<div class="bd"><h1>Ek Din FAST Mein</h1><p class="ln">Final paper 1:30 par hai. Tum 8:47 par gate par ho. Aik din jeeyo, aakhir mein transcript milegi.</p>
-<div class="tr" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><div class="st"><span role="status">Kitabein bag mein daal rahe hain</span><span class="n"></span></div>
+<div class="bd"><h1>Ek Din FAST Mein</h1><p class="ln">Final paper 1:30 par hai. Tum 8:47 par gate par ho. Poora din khelo, end mein transcript milegi.</p>
+<div class="tr" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><div class="st"><span role="status">Loading game</span><span class="n"></span></div>
 <p class="fan">Yeh university ka official product nahi.</p><button type="button">Dobara try karo</button></div><noscript><style>#load .tr,#load .st{display:none}#load .fan::after{content:' This page needs JavaScript.'}</style></noscript></div>
 <script>{ // real steps, not a timer: src/app.js calls __step(name) before each part; the rest is read from app.log. Weights = measured share of the waiting time.
-let EL;try{EL=localStorage.getItem('game.lang')==='en'}catch{}const E=["Putting books in the bag","Laying roads and lawns","The main building goes up","Classrooms and labs open","FSM building","Library and cafeteria","Gate, bridge and hostels","SFC","Mosque","Benches and lamps","Planting the garden","Cars in the parking, sun up","The gate opens"],W=(u,e)=>EL?e:u;
-const L=document.getElementById('load'),S=[['code','Kitabein bag mein daal rahe hain',14],['ground','Sarkein aur lawn bichh rahe hain',14],['main','Main building khari ho rahi hai',2],['mainin','Classroom aur lab khul rahe hain',3],['fsm','FSM building',2],['fsmin','Library aur cafeteria',3],['sites','Gate, bridge aur hostel',2],['sfc','SFC',2],['mosque','Masjid',1],['props','Bench aur lamp',2],['plants','Garden mein pauday lag rahe hain',12],['cars','Gaariyan parking mein, suraj oopar',22],['gate','Gate khul raha hai',21]],K=S.map((s,i)=>(EL&&(s[1]=E[i]),s[0])),T=S.reduce((a,s)=>a+s[2],0),q=s=>L.querySelector(s);let at=-1,done=false,t0=0;
+let EL;try{EL=localStorage.getItem('game.lang')==='en'}catch{}const W=(u,e)=>EL?e:u;
+const L=document.getElementById('load'),S=[['code','Loading game',14],['ground','Loading campus',14],['main','Loading Main building',2],['mainin','Loading classrooms and labs',3],['fsm','Loading FSM building',2],['fsmin','Loading library and cafeteria',3],['sites','Loading gates and hostels',2],['sfc','Loading SFC',2],['mosque','Loading mosque',1],['props','Loading details',2],['plants','Loading garden',12],['cars','Loading cars and light',22],['gate','Almost ready',21]],K=S.map(s=>s[0]),T=S.reduce((a,s)=>a+s[2],0),q=s=>L.querySelector(s);let at=-1,done=false,t0=0;
 const to=n=>{const i=K.indexOf(n);if(i<=at)return;at=i;const v=S.slice(0,i).reduce((a,s)=>a+s[2],0)/T;L.style.setProperty('--v',v);q('.tr').setAttribute('aria-valuenow',Math.round(v*100));q('[role=status]').textContent=S[i][1];q('.n').textContent=`${i+1} / ${S.length}`};
 const bad=t=>{if(done||L.matches('.bad'))return;L.classList.add('bad');q('[role=status]').textContent=t};
 if(EL){document.documentElement.lang='en';q('.ln').textContent='Final paper at 1:30. You are at the gate at 8:47. Live one day and get your transcript at the end.';q('.fan').textContent='Not an official product of the university.';q('button').textContent='Try again'}
@@ -52,5 +52,5 @@ globalThis.__step=n=>{to(n);return new Promise(r=>{const t=setTimeout(r,80);requ
 if(!document.createElement('canvas').getContext('webgl2'))bad(W('Is browser mein 3D nahi chalta. Naya Chrome, Edge ya Safari try karo.','This browser cannot show 3D. Try a new Chrome, Edge or Safari.'));
 addEventListener('error',e=>{if(e.target?.tagName==='SCRIPT'||!window.app)bad(W('Load nahi hua. Internet dekh kar dobara try karo.','It did not load. Check the internet and try again.'))},true);addEventListener('unhandledrejection',()=>{if(!window.app?.ok)bad(W('Kuch load nahi hua. Internet dekh kar dobara try karo.','Something did not load. Check the internet and try again.'))});
 const I=setInterval(()=>{const a=window.app;if(!a)return;const g=a.log;if(a.ok)to('gate');else if(g.some(l=>/^plants:/.test(l)))to('cars');else if(g.some(l=>/^props:/.test(l)))to('plants');if(!a.ok)return;const off=document.querySelector('.start.off'),day=document.querySelector('.start .day'),any=document.querySelector('.start .two button:not([disabled]):not([hidden])');if(any&&!t0)t0=Date.now();if(off||any&&(!day||day.hidden||!day.disabled||Date.now()-t0>6000)){done=true;clearInterval(I);L.style.setProperty('--v',1);setTimeout(()=>{L.classList.add('off');setTimeout(()=>L.remove(),550)},200)}},100)}</script>
-<script type="module" src="./js/app-XJ4MSUNI.js"></script></body>
+<script type="module" src="./js/app-KK32CTHW.js"></script></body>
 </html>
