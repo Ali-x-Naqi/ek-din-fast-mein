@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ur-Latn">
 <head>
-<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Ek Din FAST Mein: one student day on the FAST CFD campus in 3D</title>
 <meta name="description" content="Live one student day on a walkable 3D copy of the Chiniot-Faisalabad campus, from Gate 1 at 08:47 to the transcript. Made by a student, not an official university product.">
 <link rel="canonical" href="https://ali-x-naqi.github.io/ek-din-fast-mein/">
@@ -9,7 +9,7 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Ek Din FAST Mein"><meta name="twitter:description" content="Gate at 08:47, final paper at 1:30. Live one student day on the campus in 3D."><meta name="twitter:image" content="https://ali-x-naqi.github.io/ek-din-fast-mein/share.jpg">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Ek Din FAST Mein"><meta name="theme-color" content="#0c4f8f"><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="manifest" href="./manifest.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="./a/ui-4ba7d3d0/figtree.woff2" crossorigin>
-<style>html,body{margin:0;height:100%;background:#10181f;overflow:hidden}canvas{display:block;width:100vw;height:100vh;touch-action:none}
+<style>html,body{margin:0;height:100%;background:#10181f;overflow:hidden;overscroll-behavior:none;touch-action:manipulation;-webkit-text-size-adjust:100%}body{position:fixed;inset:0 0 auto;width:100%;height:var(--ah,100%)}#view{display:block;width:100%;height:100%;touch-action:none}
 /* loading screen: a real picture of the model and one campus direction board */
 @font-face{font-family:Figtree;src:url(./a/ui-4ba7d3d0/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
 #load{position:fixed;inset:0;z-index:3;overflow:hidden;background:#5b7a3a;color:#fff;font-family:Figtree,system-ui,sans-serif;transition:opacity .5s ease-out}#load.off{opacity:0;pointer-events:none}
@@ -24,8 +24,8 @@
 @media(max-height:480px){#load .bd{padding-top:18px;padding-bottom:18px;bottom:12px}#load h1{font-size:30px}#load .ln{display:none}#load .tr{margin-top:12px}#load .fan{margin-top:8px}}@media(prefers-reduced-motion:reduce){#load .tr b{animation:none;display:none}#load,#load .tr i{transition:none}}
 </style>
 <script>{const q=new URLSearchParams(location.search),c=navigator.connection||{},p=q.get('set')?q.get('set')==='phone':matchMedia('(pointer:coarse)').matches||c.saveData||/2g|3g/.test(c.effectiveType||'');globalThis.__ASSET=(p=>d=>'../'+p[d]+'/')(p?{"tex":"a/tex-64a6a3ff","gen":"a/gen-bc174089","sky":"a/sky-b2019101","models":"a/models-2223b8b2","game":"a/game-d31a9071","ui":"a/ui-4ba7d3d0"}:{"tex":"a/tex-ad851ed1","gen":"a/gen-92e71f97","sky":"a/sky-b2019101","models":"a/models-ee23dcab","game":"a/game-d31a9071","ui":"a/ui-4ba7d3d0"});if(!q.has('shot'))for(const[d,f]of [["sky","autumn_field_puresky_1k.hdr"],["gen","start.geo"]]){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.fetchPriority='low';l.href='./js/'+__ASSET(d)+f;document.head.append(l)}}</script>
-<link rel="modulepreload" href="./js/app-WIR6RDQ4.js">
-<link rel="modulepreload" href="./js/run-DILIKGUR.js">
+<link rel="modulepreload" href="./js/app-HPFZYEHV.js">
+<link rel="modulepreload" href="./js/run-YSNNLJK2.js">
 <link rel="modulepreload" href="./js/plants-WZG2EQ3T.js">
 <link rel="modulepreload" href="./js/chunk-ZYOW5BUI.js">
 <link rel="modulepreload" href="./js/chunk-NYIWALJ2.js">
@@ -43,12 +43,14 @@
 <div class="tr" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><div class="st"><span role="status">Kitabein bag mein daal rahe hain</span><span class="n"></span></div>
 <p class="fan">Yeh university ka official product nahi.</p><button type="button">Dobara try karo</button></div><noscript><style>#load .tr,#load .st{display:none}#load .fan::after{content:' This page needs JavaScript.'}</style></noscript></div>
 <script>{ // real steps, not a timer: src/app.js calls __step(name) before each part; the rest is read from app.log. Weights = measured share of the waiting time.
-const L=document.getElementById('load'),S=[['code','Kitabein bag mein daal rahe hain',14],['ground','Sarkein aur lawn bichh rahe hain',14],['main','Main building khari ho rahi hai',2],['mainin','Classroom aur lab khul rahe hain',3],['fsm','FSM building',2],['fsmin','Library aur cafeteria',3],['sites','Gate, bridge aur hostel',2],['sfc','SFC',2],['mosque','Masjid',1],['props','Bench aur lamp',2],['plants','Garden mein pauday lag rahe hain',12],['cars','Gaariyan parking mein, suraj oopar',22],['gate','Gate khul raha hai',21]],K=S.map(s=>s[0]),T=S.reduce((a,s)=>a+s[2],0),q=s=>L.querySelector(s);let at=-1,done=false,t0=0;
+let EL;try{EL=localStorage.getItem('game.lang')==='en'}catch{}const E=["Putting books in the bag","Laying roads and lawns","The main building goes up","Classrooms and labs open","FSM building","Library and cafeteria","Gate, bridge and hostels","SFC","Mosque","Benches and lamps","Planting the garden","Cars in the parking, sun up","The gate opens"],W=(u,e)=>EL?e:u;
+const L=document.getElementById('load'),S=[['code','Kitabein bag mein daal rahe hain',14],['ground','Sarkein aur lawn bichh rahe hain',14],['main','Main building khari ho rahi hai',2],['mainin','Classroom aur lab khul rahe hain',3],['fsm','FSM building',2],['fsmin','Library aur cafeteria',3],['sites','Gate, bridge aur hostel',2],['sfc','SFC',2],['mosque','Masjid',1],['props','Bench aur lamp',2],['plants','Garden mein pauday lag rahe hain',12],['cars','Gaariyan parking mein, suraj oopar',22],['gate','Gate khul raha hai',21]],K=S.map((s,i)=>(EL&&(s[1]=E[i]),s[0])),T=S.reduce((a,s)=>a+s[2],0),q=s=>L.querySelector(s);let at=-1,done=false,t0=0;
 const to=n=>{const i=K.indexOf(n);if(i<=at)return;at=i;const v=S.slice(0,i).reduce((a,s)=>a+s[2],0)/T;L.style.setProperty('--v',v);q('.tr').setAttribute('aria-valuenow',Math.round(v*100));q('[role=status]').textContent=S[i][1];q('.n').textContent=`${i+1} / ${S.length}`};
 const bad=t=>{if(done||L.matches('.bad'))return;L.classList.add('bad');q('[role=status]').textContent=t};
+if(EL){document.documentElement.lang='en';q('.ln').textContent='Final paper at 1:30. You are at the gate at 8:47. Live one day and get your transcript at the end.';q('.fan').textContent='Not an official product of the university.';q('button').textContent='Try again'}
 globalThis.__step=n=>{to(n);return new Promise(r=>{const t=setTimeout(r,80);requestAnimationFrame(()=>setTimeout(()=>{clearTimeout(t);r()},0))})};to('code');q('button').onclick=()=>location.reload();
-if(!document.createElement('canvas').getContext('webgl2'))bad('Is browser mein 3D nahi chalta. Naya Chrome, Edge ya Safari try karo.');
-addEventListener('error',e=>{if(e.target?.tagName==='SCRIPT'||!window.app)bad('Load nahi hua. Internet dekh kar dobara try karo.')},true);addEventListener('unhandledrejection',()=>{if(!window.app?.ok)bad('Kuch load nahi hua. Internet dekh kar dobara try karo.')});
+if(!document.createElement('canvas').getContext('webgl2'))bad(W('Is browser mein 3D nahi chalta. Naya Chrome, Edge ya Safari try karo.','This browser cannot show 3D. Try a new Chrome, Edge or Safari.'));
+addEventListener('error',e=>{if(e.target?.tagName==='SCRIPT'||!window.app)bad(W('Load nahi hua. Internet dekh kar dobara try karo.','It did not load. Check the internet and try again.'))},true);addEventListener('unhandledrejection',()=>{if(!window.app?.ok)bad(W('Kuch load nahi hua. Internet dekh kar dobara try karo.','Something did not load. Check the internet and try again.'))});
 const I=setInterval(()=>{const a=window.app;if(!a)return;const g=a.log;if(a.ok)to('gate');else if(g.some(l=>/^plants:/.test(l)))to('cars');else if(g.some(l=>/^props:/.test(l)))to('plants');if(!a.ok)return;const off=document.querySelector('.start.off'),day=document.querySelector('.start .day'),any=document.querySelector('.start .two button:not([disabled]):not([hidden])');if(any&&!t0)t0=Date.now();if(off||any&&(!day||day.hidden||!day.disabled||Date.now()-t0>6000)){done=true;clearInterval(I);L.style.setProperty('--v',1);setTimeout(()=>{L.classList.add('off');setTimeout(()=>L.remove(),550)},200)}},100)}</script>
-<script type="module" src="./js/app-WIR6RDQ4.js"></script></body>
+<script type="module" src="./js/app-HPFZYEHV.js"></script></body>
 </html>
