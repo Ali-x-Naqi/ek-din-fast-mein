@@ -1,0 +1,1 @@
+import{f as a,g as b,h as c}from"./chunk-LORE7YNU.js";import"./chunk-HD2BKTZ3.js";import"./chunk-QAFE2UOV.js";import"./chunk-BS24TFLU.js";import"./chunk-CXZMCJ6R.js";import"./chunk-IG4A3Y4U.js";import"./chunk-R34IHGZU.js";import"./chunk-OPSASNBY.js";import"./chunk-WOT6VMZA.js";export{b as CLASS,a as WHO,c as createPeople};
