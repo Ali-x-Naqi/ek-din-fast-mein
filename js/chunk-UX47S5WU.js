@@ -1,0 +1,1 @@
+var e=(()=>{try{let t=navigator.userAgent;return/iPhone|iPad|iPod/.test(t)||/Macintosh/.test(t)&&navigator.maxTouchPoints>1||matchMedia("(pointer:coarse)").matches&&navigator.deviceMemory<=3||Date.now()-(+localStorage.getItem("game.weak")||0)<2592e5}catch{return!1}})();export{e as a};
