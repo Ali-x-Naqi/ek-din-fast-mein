@@ -30,8 +30,8 @@
   const half = Math.acos((-.01454 - Math.sin(lat) * Math.sin(dec)) / (Math.cos(lat) * Math.cos(dec))) * 12 / Math.PI, up = mid - half, down = mid + half;
   return h < up - .4 || h >= down + .45 ? 'night' : h < 11 ? 'morning' : h < 15 ? 'noon' : h < down - .6 ? 'afternoon' : 'sunset';
 })()]]]){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='anonymous';l.fetchPriority='low';l.href='./js/'+__ASSET(d)+f;document.head.append(l)}}</script>
-<link rel="modulepreload" href="./js/app-LKLGRAGY.js">
-<link rel="modulepreload" href="./js/run-VWAWWMH6.js">
+<link rel="modulepreload" href="./js/app-SLBXQZEW.js">
+<link rel="modulepreload" href="./js/run-STY6T55L.js">
 <link rel="modulepreload" href="./js/plants-DQLHUU3Y.js">
 <link rel="modulepreload" href="./js/chunk-SRP3CD3S.js">
 <link rel="modulepreload" href="./js/chunk-D73RFNB5.js">
@@ -80,5 +80,5 @@ globalThis.__step=n=>{to(n);return new Promise(r=>{const t=setTimeout(r,80);requ
 if(!document.createElement('canvas').getContext('webgl2'))bad(W('Is browser mein 3D nahi chalta. Naya Chrome, Edge ya Safari try karo.','This browser cannot show 3D. Try a new Chrome, Edge or Safari.'));
 addEventListener('error',e=>{if(e.target?.tagName==='SCRIPT'||!window.app)bad(W('Load nahi hua. Internet dekh kar dobara try karo.','It did not load. Check the internet and try again.'))},true);addEventListener('unhandledrejection',e=>{if(!window.app?.ok&&!done){try{pt('game.falls',JSON.stringify([...(JSON.parse(gt('game.falls'))||[]),'start '+(gt('q')||'')+': '+String(e.reason?.message||e.reason).slice(0,140)].slice(-5)))}catch{}}if(!window.app?.ok)bad(W('Kuch load nahi hua. Internet dekh kar dobara try karo.','Something did not load. Check the internet and try again.'))});
 const I=setInterval(()=>{const a=window.app;if(!a)return;const g=a.log;if(a.ok)to('gate');else if(g.some(l=>/^plants:/.test(l)))to('cars');else if(g.some(l=>/^props:/.test(l)))to('props');if(!a.ok)return;const off=document.querySelector('.start.off'),day=document.querySelector('.start .day'),any=document.querySelector('.start .two button:not([disabled]):not([hidden])');if(any&&!t0)t0=Date.now();if(off||any&&(!day||day.hidden||!day.disabled||Date.now()-t0>6000)){done=true;dead=false;clearInterval(I);clearInterval(DI);setTimeout(()=>{if(!dead)opening(false)},8000);try{sessionStorage.removeItem('game.tries')}catch{}L.style.setProperty('--v',1);q('.n').textContent='100%';setTimeout(()=>{L.classList.add('off');setTimeout(()=>L.remove(),550)},200)}},100)}</script>
-<script type="module" src="./js/app-LKLGRAGY.js"></script></body>
+<script type="module" src="./js/app-SLBXQZEW.js"></script></body>
 </html>
